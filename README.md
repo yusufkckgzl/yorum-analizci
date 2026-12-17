@@ -51,3 +51,4 @@ python analiz.py
 - Prompt engineering ile modelin cevap formatını kontrol etmek
 - API anahtarlarını `.env` ve `.gitignore` ile güvenli şekilde yönetmek
 - API hatalarını yorumlamak: geçersiz anahtar (401) ve model yoğunluğu (503) gibi durumlarda sorunu bulup farklı bir modele geçerek çözmek
+- try/except ile API hatalarını yakalayıp programın çökmesini önlemek
