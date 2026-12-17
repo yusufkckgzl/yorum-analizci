@@ -30,7 +30,7 @@ git clone https://github.com/yusufkckgzl/yorum-analizci.git
 cd yorum-analizci
 python -m venv venv
 venv\Scripts\activate
-pip install google-genai python-dotenv
+pip install -r requirements.txt
 ```
 
 Proje klasöründe `.env` adlı bir dosya oluşturup içine kendi API anahtarınızı yazın ([Google AI Studio](https://aistudio.google.com/app/apikey) üzerinden ücretsiz alınabilir):
