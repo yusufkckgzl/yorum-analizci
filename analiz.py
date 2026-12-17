@@ -1,5 +1,6 @@
 from dotenv import load_dotenv
 from google import genai
+from google.genai import errors
 
 load_dotenv()
 client = genai.Client()
@@ -26,4 +27,7 @@ if __name__ == "__main__":
         if yorum.lower() == "q":
             break
         if yorum:
-            print(yorumu_analiz_et(yorum))
+            try:
+                print(yorumu_analiz_et(yorum))
+            except errors.APIError as hata:
+                print(f"Gemini'ye ulaşılamadı (hata kodu: {hata.code}). Biraz sonra tekrar dene.")
